@@ -1,0 +1,36 @@
+@charset "utf-8";
+/* CSS Document */
+*{
+	box-sizing: border-box;
+}
+body{
+	background: url("background.png")fixed top right;
+}
+#container{
+	width: 1000px;
+	  margin: 0 auto;
+	background-color:aqua
+	
+}
+.left{
+	width:480px;
+	height:200px;
+	background-color:rgba(150,150,150,1.00);
+	border-radius: 20px;
+	float: left;
+	margin: 0px 10px 0px 10px;
+	padding: 10px 10px 10px 10px;
+	
+}
+
+.right{
+	width:480px;
+	height:200px;
+	background-color:rgba(150,150,150,1.00);
+	border-radius: 20px;
+	float: left;
+	padding: 10px 10px 10px 10px;
+		}
+footer{
+	background-color:rgba(91,235,228,1.00)
+}
